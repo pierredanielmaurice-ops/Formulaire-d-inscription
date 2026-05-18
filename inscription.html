@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--groupe 1: information personnelles-->
+    <fieldset>
+<legend>information personnelle</legend>
+ <!-- Civilité -->
+    <label for="civilite">Civilité :</label>
+    <select id="civilite" name="civilite" required>
+        <option value="">-- Choisir --</option>
+        <option value="M">M.</option>
+        <option value="Mme">Mme</option>
+        <option value="Mlle">Mlle</option>
+
+        
+    </select>
+    <br><br>
+    <label for="nom">Nom :</label>
+
+<input 
+    type="text"
+    id="nom"
+    name="nom"
+    minlength="2"
+    required
+>
+<label for="prenom">Prénom :</label>
+
+<input 
+    type="text"
+    id="prenom"
+    name="prenom"
+    minlength="2"
+    required
+>
+<label for="dateNaissance">Date de naissance :</label>
+
+<input 
+    type="date"
+    id="dateNaissance"
+    name="dateNaissance"
+    max="2008-01-01"
+    required
+>
+    </fieldset>
+
+    <!-- Groupe 2 : Coordonnées -->
+<fieldset>
+    <legend>Coordonnées</legend>
+<label for="email">Email :</label>
+
+<input 
+    type="email"
+    id="email"
+    name="email"
+    required
+>
+<label for="telephone">Téléphone :</label>
+
+<input 
+    type="tel"
+    id="telephone"
+    name="telephone"
+    pattern="\+509[0-9]{8}"
+    required
+>
+<label for="ville">Ville :</label>
+
+<input 
+    type="text"
+    id="ville"
+    name="ville"
+    required
+>
+<label for="pays">Pays :</label>
+
+<select id="pays" name="pays" required>
+    <option value="haiti" selected>Haïti</option>
+    <option value="france">France</option>
+    <option value="canada">Canada</option>
+    <option value="usa">USA</option>
+</select>
+</fieldset>
+
+<label for="formation">Formation choisie :</label>
+
+<select id="formation" name="formation" required>
+    <option value="">-- Choisir une formation --</option>
+    <option value="html_css">HTML/CSS</option>
+    <option value="javascript">JavaScript</option>
+    <option value="react">React</option>
+    <option value="pack_complet">Pack complet</option>
+</select>
+
+<label>Niveau actuel :</label>
+<br>
+
+<input type="radio" id="debutant" name="niveau" value="debutant" required>
+<label for="debutant">Débutant</label>
+
+<br>
+
+<input type="radio" id="intermediaire" name="niveau" value="intermediaire">
+<label for="intermediaire">Intermédiaire</label>
+
+<br>
+
+<input type="radio" id="avance" name="niveau" value="avance">
+<label for="avance">Avancé</label>
+<label for="dateDebut">Date de début souhaitée :</label>
+
+<input 
+    type="date"
+    id="dateDebut"
+    name="dateDebut"
+    min="2026-01-23"
+    required
+>
+<label for="motivation">Motivation :</label>
+<br>
+
+<textarea 
+    id="motivation"
+    name="motivation"
+    rows="10"
+    maxlength="500"
+    required
+    placeholder="Explique ta motivation..."
+></textarea>
+
+<!--groupe 4: option-->
+
+<fieldset>
+    <legend>Modalité *</legend>
+
+    <input type="radio" id="presentiel" name="modalite" value="presentiel" required>
+    <label for="presentiel">Présentiel</label>
+
+    <input type="radio" id="enligne" name="modalite" value="enligne">
+    <label for="enligne">En ligne</label>
+
+    <input type="radio" id="hybride" name="modalite" value="hybride">
+    <label for="hybride">Hybride</label>
+</fieldset>
+
+<!-- Horaires préférés -->
+<fieldset>
+    <legend>Horaires préférés</legend>
+
+    <input type="checkbox" id="matin" name="horaire" value="matin">
+    <label for="matin">Matin</label>
+
+    <input type="checkbox" id="apresmidi" name="horaire" value="apres-midi">
+    <label for="apresmidi">Après-midi</label>
+
+    <input type="checkbox" id="soir" name="horaire" value="soir">
+    <label for="soir">Soir</label>
+</fieldset>
+
+<!-- Recevoir la newsletter -->
+<fieldset>
+    <legend>Newsletter</legend>
+
+    <input type="checkbox" id="newsletter" name="newsletter">
+    <label for="newsletter">
+        Recevoir la newsletter
+    </label>
+</fieldset>
+
+<!-- Conditions générales -->
+<fieldset>
+    <legend>Validation</legend>
+
+    <input type="checkbox" id="conditions" name="conditions" required>
+    <label for="conditions">
+        J'accepte les conditions générales *
+    </label>
+</fieldset>
+<!-- Bouton de validation -->
+<button type="submit">
+    Valider mon inscription
+</button>
+<!-- Bouton effacer -->
+<button type="reset">
+    Effacer
+</button>
+    
+</body>
+</html>
